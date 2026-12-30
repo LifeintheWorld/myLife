@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#24152f">
+<title>Minha Lua, Meu Universo 🌙</title>
+<style>
+:root{--pink:#ff9fc8;--lav:#cbb7ff;--ink:#fff7fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 20% 10%,#56365f 0,transparent 35%),radial-gradient(ellipse at 90% 70%,#49305f 0,transparent 40%),linear-gradient(145deg,#170f27,#2c1a3d 55%,#171326);overflow-x:hidden}
+.stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;content:"";background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent),radial-gradient(1px 1px at 90px 80px,#fff 50%,transparent),radial-gradient(1.5px 1.5px at 160px 140px,#ffd7ec 50%,transparent),radial-gradient(1px 1px at 240px 50px,#fff 50%,transparent);background-size:280px 190px;opacity:.55;animation:twinkle 5s ease-in-out infinite alternate}
+.stars:before{opacity:.4;transform:translate(80px,60px);animation-delay:1s}.stars:after{opacity:.3;transform:translate(140px,110px);animation-delay:2s}
+@keyframes twinkle{to{opacity:.15}}
+main{width:min(760px,92%);margin:auto;padding:58px 0 70px;position:relative;z-index:1}
+.hero{text-align:center;min-height:76vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.moon{font-size:clamp(4rem,14vw,7rem);filter:drop-shadow(0 0 25px #f8b9df);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:600 .72rem Arial,sans-serif;color:#e9c9ff;margin:22px 0 12px}
+h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.05;margin:0;color:#ffe0ef;text-shadow:0 4px 30px #ff9fc855}
+.subtitle{font-size:clamp(1.05rem,3vw,1.35rem);color:#eadcf4;max-width:530px;line-height:1.7;margin:22px auto 30px}
+button{border:1px solid #ffd0e7;background:linear-gradient(135deg,#f49ac4,#b69ae9);color:#2b1736;border-radius:999px;padding:15px 25px;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 8px 30px #d78dbb44;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 34px #d78dbb77}
+section{margin:35px 0;padding:clamp(24px,6vw,45px);border:1px solid #ffffff20;border-radius:25px;background:#ffffff0b;backdrop-filter:blur(8px);box-shadow:0 15px 50px #00000018}
+h2{text-align:center;color:#ffd3e8;font-size:clamp(1.7rem,5vw,2.4rem);margin:0 0 24px}
+.letter{font-size:clamp(1.08rem,2.7vw,1.25rem);line-height:1.95;color:#f8edf8}
+.letter p{margin:0 0 18px}
+.signature{text-align:right;color:#ffc1df;font-style:italic;font-size:1.35rem;margin-top:28px}
+.promise{text-align:center;font-size:1.2rem;line-height:1.8;color:#f8eafa}
+.promise strong{color:#ffb9dc}
+.hidden-message{display:none;margin-top:25px;text-align:center;color:#ffe1f0;font-size:1.15rem;line-height:1.8;animation:appear .7s ease}
+.hidden-message.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+footer{text-align:center;color:#d9c5e8;font: .85rem Arial,sans-serif;padding:20px 0 0;line-height:1.8}
+.heart{position:fixed;bottom:-30px;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:.75}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main>
+  <header class="hero">
+    <div class="moon">🌙</div>
+    <div class="eyebrow">um pedacinho do meu coração para você</div>
+    <h1>Minha Lua,<br>meu universo</h1>
+    <p class="subtitle">Se eu pudesse escolher de novo, em meio a milhões de caminhos, meu coração ainda escolheria você.</p>
+    <button onclick="document.getElementById('declaracao').scrollIntoView({behavior:'smooth'})">Tenho algo para te dizer 💗</button>
+  </header>
+
+  <section id="declaracao">
+    <h2>Para você, Mailane ✨</h2>
+    <div class="letter">
+      <p>Minha Lua,</p>
+      <p>Às vezes eu tento encontrar palavras para explicar o tamanho do que sinto por você, mas parece que nenhuma delas é suficiente. É que eu sou completamente apaixonado por você — pelo seu jeitinho, pelo seu sorriso, pela sua presença e por essa forma tão única que você tem de deixar meus dias mais bonitos.</p>
+      <p>Você se tornou alguém muito especial para mim. E quando penso no futuro, não penso apenas nos lugares que quero conhecer ou nas coisas que quero conquistar. Penso em viver momentos ao seu lado, dividir sonhos, enfrentar os dias difíceis de mãos dadas e comemorar até as pequenas vitórias com você.</p>
+      <p>Eu mudaria muita coisa na minha vida, reorganizaria meus caminhos e faria o que estivesse ao meu alcance para construir uma vida em que a gente pudesse ficar juntinho. Não porque eu deixaria de ser quem sou, mas porque você me inspira a crescer, melhorar e ser alguém capaz de cuidar bonito desse sentimento.</p>
+      <p>Não prometo que todos os dias serão perfeitos. Prometo sinceridade, carinho, respeito, esforço e vontade de fazer dar certo. Quero ser paz nos seus dias difíceis, sorriso nos seus dias bons e alguém com quem você possa contar.</p>
+      <p>Se existe uma coisa que eu quero que você nunca duvide, é disso: você é muito importante para mim. Eu tenho um carinho imenso por você e sou feliz por ter encontrado alguém que faz meu coração sentir tudo isso.</p>
+      <p>Gosto de você mais do que consigo explicar, minha Lua. E, se depender de mim, ainda vamos escrever muitos capítulos lindos dessa nossa história. ❤️</p>
+    </div>
+    <div class="signature">Com todo meu carinho,<br>alguém que é apaixonado por você. 💗</div>
+  </section>
+
+  <section>
+    <h2>Uma promessa bem simples 🌷</h2>
+    <p class="promise">Entre tantos caminhos que a vida pode me mostrar,<br><strong>eu quero continuar escolhendo você.</strong><br>Com calma, com verdade e com todo o amor que existe em mim.</p>
+    <div style="text-align:center;margin-top:26px">
+      <button id="surprise" onclick="reveal()">Tem mais uma coisinha… 💌</button>
+      <div class="hidden-message" id="secret">Lua, você não precisa ser a lua de todas as noites…<br>mas, no meu céu, sempre vai ser a mais especial. 🌙<br><br><strong>Eu te adoro, Mailane! ❤️</strong></div>
+    </div>
+  </section>
+  <footer>Feito com carinho, pensando em você.<br>🌙 Mailane, minha Lua. 💗</footer>
+</main>
+<script>
+function reveal(){
+ const msg=document.getElementById('secret');
+ msg.classList.add('show');
+ document.getElementById('surprise').textContent='Meu coração é todinho seu 💗';
+ for(let i=0;i<18;i++) setTimeout(makeHeart,i*100);
+}
+function makeHeart(){
+ const h=document.createElement('span');h.className='heart';
+ h.textContent=['💗','💕','♡','✨'][Math.floor(Math.random()*4)];
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(14+Math.random()*20)+'px';
+ h.style.animationDuration=(4+Math.random()*4)+'s';
+ document.body.appendChild(h);setTimeout(()=>h.remove(),8500);
+}
+setInterval(()=>{if(Math.random()>.45)makeHeart()},1400);
+</script>
+</body>
+</html>
